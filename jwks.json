@@ -1,0 +1,12 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "use": "sig",
+      "alg": "RS256",
+      "kid": "medicus-claude-2026-08-16",
+      "n": "x0VPaef2ySRmJZTMs525mlUoFuT4MtPeAu77XtvfWtJyNmtsO-X9a9Pji8rxAq5dRIiHKbrtaFezSjHKpC_rK7VbUFdaj2Xgo5hplCyB-bvprnAN1ahm_CQeWGxGD93tatXeA1DZZ6AujEYyUaTqCukJWplZd-9g3AaRsiJW6Lj3LLEh_obKegxbb__d17wj9xPC-VFS7PnqXa-s6RuOZJlKvMT2S3m-cA_nbOv4lrHXOq-wm61isCvXn_oB6iQ0M1pwUBnwfekmkZXLhPZWWldaJQXsb9iKe74zNw51HB7_dw5yIc7nWlsgBLlFuGDCpZrO_FP61TpVa4fSHmGd7Q",
+      "e": "AQAB"
+    }
+  ]
+}
